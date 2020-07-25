@@ -1,6 +1,9 @@
 # Summary
 The ConsoleMenuHelper uses reflection to find menu items.  It then groups them be menu name that is specified in the ConsoleMenuItem attribute.
 
+## Reference
+See [Example 1](https://github.com/madcodemonkey/ConsoleMenuHelper/tree/master/src/Examples/Example1) to run the code you are looking at in this example.
+
 ## Step 1: Console
 Create a .NET Core console application.
 
