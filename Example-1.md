@@ -91,8 +91,8 @@ public class WhatIsYourNameMenuItem : IConsoleMenuItem
 Follow these sub-steps
 1. Create an instance of ConsoleMenu
 1. Optional: Add your dependencies.  You don't have to specify any, but if you do you MUST do it before calling AddMenuItemViaReflection
-1. Call AddMenuItemViaReflection and specify the assembly that contains your menu items.  If its the console application itself, use Assembly.GetExecutingAssembly()
-1. Call  DisplayMenuAsync with the name of your main menu ("Hello1" below).
+1. Call AddMenuItemViaReflection and specify the assembly that contains your menu items.  If it's the console application itself, use Assembly.GetExecutingAssembly()
+1. Call DisplayMenuAsync with the name of your main menu ("Hello1" below).
 
 ```csharp
 using System;
