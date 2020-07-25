@@ -8,7 +8,7 @@ Create a .NET Core console application.
 Install the [ConsoleMenuHelper Nuget package](https://www.nuget.org/packages/ConsoleMenuHelper) into your .NET project.
 
 ## Step 3: Create some menu options
-You must decorate each menu item with the ConsoleMenuItem attribute and specify:
+You must implement the IConsoleMenuItem interface and decorate each menu item with the ConsoleMenuItem attribute and specify:
 1. Menu name "Hello1" in the example below.  Now all classes with "Hello1" are in the same menu.
 1. Optional: Add a menu number.  If not specified, one will be generated (sorted by ItemText and assigned sequentially)
 1. Optional: Add a data string.  It will be assigned to the AttributeData property once instantiated.
