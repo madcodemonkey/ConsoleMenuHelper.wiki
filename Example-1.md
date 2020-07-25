@@ -1,4 +1,4 @@
-# Example 1
+# Summary
 The ConsoleMenuHelper uses reflection to find menu items.  It then groups them be menu name that is specified in the ConsoleMenuItem attribute.
 
 ## Step 1: Console
