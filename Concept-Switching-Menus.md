@@ -35,7 +35,7 @@ namespace Example1
 ```
 Notes
 - Here I'm using the overload with the most parameters.  
-   - I specify the name of the menu, "Hello2", which should be the title of the menu in the ConsoleMenuItemAttribute that decorates on the menu items.
+   - I specify the name of the menu, "Hello2", which should be the title of the menu in the ConsoleMenuItemAttribute that decorates all your menu item classes.
    - I specify a title, "Hello Two", for the menu.  This will appear at the top of the menu above the options.
    - I specify a breadcrumb trail type, BreadCrumbType.Concatenate.  There are three different values here
        1. BreadCrumbType.None - Don't show a breadcrumb trail
