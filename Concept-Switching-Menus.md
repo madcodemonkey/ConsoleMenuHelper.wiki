@@ -37,7 +37,7 @@ Notes
 - Here I'm using the overload with the most parameters.  
    - I specify the name of the menu, "Hello2", which should be the title of the menu in the ConsoleMenuItemAttribute that decorates all your menu item classes.
    - I specify a title, "Hello Two", for the menu.  This will appear at the top of the menu above the options.
-   - I specify a breadcrumb trail type, BreadCrumbType.Concatenate.  There are three different values here
+   - I specify a breadcrumb trail type, BreadCrumbType.Concatenate.  There are three different values available:
        1. BreadCrumbType.None - Don't show a breadcrumb trail
        1. BreadCrumbType.ParentOnly - Show the parent and child only
        1. BreadCrumbType.Concatenate - Look at the parents breadcrumb trail and add to it. If the parent doesn't have a breadcrumb trail then just use the parent's title to build one.
