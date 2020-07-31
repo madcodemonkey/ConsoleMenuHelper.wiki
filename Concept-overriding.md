@@ -32,7 +32,7 @@ static void AddMyDependencies(IServiceCollection serviceCollection)
    serviceCollection.AddTransient<IAustinPowersMenuItem, AustinPowersMenuItem>();
 
    // Overriding a built in component
-   serviceCollection.AddSingleton<IExitConsoleMenuItem,ExitConsoleOverrideMenuItem>();
+   serviceCollection.AddTransient<IExitConsoleMenuItem,ExitConsoleOverrideMenuItem>();
 }
 ```
 
