@@ -1,4 +1,4 @@
-You can override any of the built in classes that are being registered [ConsoleMenu.cs](https://github.com/madcodemonkey/ConsoleMenuHelper/blob/master/src/ConsoleMenuHelper/ConsoleMenu.cs) RegisterInternalDependencies.  Currently, it looks like this:
+You can override any of the built in classes that are being registered [ConsoleMenu.cs](https://github.com/madcodemonkey/ConsoleMenuHelper/blob/master/src/ConsoleMenuHelper/ConsoleMenu.cs) RegisterInternalDependencies method.  Currently, it looks like this:
 
 ```csharp
 /// <summary>Register internal dependencies</summary>
