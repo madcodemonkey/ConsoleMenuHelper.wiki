@@ -10,5 +10,5 @@ Used to create .NET Core console applications with menus.  It uses reflection to
 - [Overriding built-in classes](Concept-overriding)
 
 # Included Helpers
-- [Prompt Helper](Prompt-Helper) - An injectable service that helps you get information from users
-- [Console Command](Console-Command) - An injectable service that wraps Console so that you can more easily Unit test your menu items.  I use it mainly for testing Prompt Helper.
+- [Prompt Helper](Prompt-Helper) (**TODO**)- An injectable service that helps you get information from users
+- [Console Command](Console-Command) (**TODO**) - An injectable service that wraps Console so that you can more easily Unit test your menu items.  I use it mainly for testing Prompt Helper.
