@@ -36,7 +36,7 @@ static void AddMyDependencies(IServiceCollection serviceCollection)
 }
 ```
 
-This works because I first register the dependencies of the ConsoleMenuHelper FIRST and then I you call AddMenuItemViaReflection on the ConsoleMenu object to register your dependencies; thus, overwriting what I setup.
+This works because I first register the dependencies of the ConsoleMenuHelper and then I **you** call AddMenuItemViaReflection on the ConsoleMenu object to register your dependencies; thus, overwriting what I setup.
 ```csharp
    var menu = new ConsoleMenu();
 
