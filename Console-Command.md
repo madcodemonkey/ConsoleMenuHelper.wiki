@@ -1,4 +1,8 @@
-This is just a simple wrapper around Console to allow me to test things like PromptHelper; however, you can use it with your own menus if you wish to test them.   Here is the interface with descriptions for each method:
+# Summary
+This is an injectable service that wraps Console so that you can more easily Unit test your menu items. I use it mainly for testing Prompt Helper; however, you can use it with your own menus if you wish to test them.   
+
+# Interface
+Here is the interface with descriptions for each method:
 
 ```csharp
 /// <summary>A wrapper around console commands.</summary>
