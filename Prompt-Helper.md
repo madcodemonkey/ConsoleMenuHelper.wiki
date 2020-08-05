@@ -1,4 +1,7 @@
+# Summary
+This is an injectable service that helps you get information from users.
 
+# Interface
 Here is the interface with descriptions for each method:
 
 ```csharp
