@@ -154,4 +154,4 @@ class Program
 Notes
 - In this example, I'm using IConfiguration and injecting it as a singleton so that my menu items can gain access to things in "appsettings.json"
 - You'll notice that I register ONE menu item manually. I did this because I attributed an INTERFACE and I need to specify the concrete class; otherwise, you will get an exception.
-- Finally, I show an example over overriding a built in menu item called IExitConsoleMenuItem.  It is injected into every menu to give you an option to exit with a value of zero.
+- Finally, I show an example of overriding a built in menu item called IExitConsoleMenuItem.  It is injected into every menu to give you an option to exit with a value of zero.
